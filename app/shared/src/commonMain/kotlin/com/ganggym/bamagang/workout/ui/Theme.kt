@@ -12,6 +12,7 @@ fun GangGymTheme(
     MaterialTheme(
         colorScheme = if (darkTheme) DarkColors else LightColors,
         typography = gangGymTypography(),
+        shapes = GangGymShapes,
         content = content
     )
 }
