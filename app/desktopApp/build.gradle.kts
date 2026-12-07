@@ -23,6 +23,11 @@ compose.desktop {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
             packageName = "com.ganggym.bamagang.workout"
             packageVersion = "1.0.0"
+
+            // Іконки інсталяторів і ярликів (згенеровані з branding/gg_logo_white.png)
+            windows { iconFile.set(project.file("icons/icon.ico")) }
+            macOS { iconFile.set(project.file("icons/icon.icns")) }
+            linux { iconFile.set(project.file("icons/icon.png")) }
         }
     }
 }
